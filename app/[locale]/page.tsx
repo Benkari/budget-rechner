@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Concept } from "@/components/concept";
 import { Experience } from "@/components/experience";
+import { ExploreMore } from "@/components/explore-more";
 import { Hero } from "@/components/hero";
 import { routing } from "@/i18n/routing";
 import { getBudgetView } from "@/lib/data/budget-source";
@@ -41,6 +42,7 @@ export default async function HomePage({
       <Hero view={view} />
       <Concept />
       <Experience view={view} />
+      <ExploreMore />
     </main>
   );
 }

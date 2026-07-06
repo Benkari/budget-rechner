@@ -132,6 +132,7 @@
     "ug-43": "Umwelt, Klima und Kreislaufwirtschaft",
     "ug-44": "Finanzausgleich",
     "ug-45": "Bundesvermögen",
+    "ug-46": "Finanzmarktstabilität",
     "ug-58": "Finanzierungen, Währungstauschverträge"
   },
   "summary": {
@@ -170,6 +171,180 @@
   "a11y": {
     "segmentLabel": "{name}: {amount} – {share} deines Gehalts",
     "emphasisBarLabel": "{name} im Verhältnis zu deinem restlichen Gehalt",
-    "heroFigure": "Gesamtauszahlungen des Bundes 2026"
+    "heroFigure": "Gesamtauszahlungen des Bundes 2026",
+    "budgetSegmentLabel": "{name}: {amount} – {share} des Budgets {year}"
+  },
+  "nav": {
+    "label": "Weitere Ansichten",
+    "years": "Jahre",
+    "trends": "Trends",
+    "countries": "Länder"
+  },
+  "explore": {
+    "title": "Noch mehr entdecken",
+    "sub": "Das Budget im Zeitverlauf, im Jahresvergleich und neben anderen Ländern – interaktiv und mit echten Zahlen.",
+    "years": {
+      "title": "Jahresvergleich",
+      "text": "2024, 2025 und 2026 nebeneinander: Welche Posten wachsen, welche schrumpfen?",
+      "cta": "Jahre vergleichen"
+    },
+    "trends": {
+      "title": "Trends",
+      "text": "30 Jahre Staatsausgaben in Kurven – plus die großen Budgetposten im Verlauf.",
+      "cta": "Trends ansehen"
+    },
+    "countries": {
+      "title": "Ländervergleich",
+      "text": "Wie viel geben Österreich, Deutschland oder Schweden aus – und wofür?",
+      "cta": "Länder vergleichen"
+    }
+  },
+  "charts": {
+    "showTable": "Daten als Tabelle anzeigen",
+    "hideTable": "Tabelle ausblenden"
+  },
+  "years": {
+    "metaTitle": "Jahresvergleich: Österreichs Budget 2024–2026",
+    "metaDescription": "Vergleiche Österreichs Bundesbudget über die Jahre: Auszahlungen 2024, 2025 und 2026 nebeneinander, mit Veränderungen je Kategorie – interaktiv und mit echten Zahlen.",
+    "kicker": "Budget im Jahresvergleich",
+    "title": "Was sich von Jahr zu Jahr ändert",
+    "lead": "Wähle zwei Jahre und sieh, wie sich die Auszahlungen des Bundes verschieben – Posten für Posten, mit denselben Kategorien wie im Rechner.",
+    "pickerA": "Jahr A",
+    "pickerB": "Jahr B",
+    "sameYear": "Du vergleichst {year} mit sich selbst – wähle oben zwei unterschiedliche Jahre.",
+    "headline": "Von <strong>{totalA}</strong> ({yearA}) auf <strong>{totalB}</strong> ({yearB}): eine Veränderung um <strong>{delta}</strong> bzw. {pct}.",
+    "bnUnit": "Mrd. €",
+    "deltaTitle": "Veränderung je Kategorie: {yearB} gegenüber {yearA}",
+    "deltaSub": "Balken nach rechts heißt mehr Geld, nach links weniger. Die Werte stehen jeweils am Balkenende.",
+    "tableCaption": "Auszahlungen je Kategorie in beiden Jahren, mit absoluter und relativer Veränderung",
+    "figures": {
+      "erfolg": "vorläufiger Erfolg",
+      "bva": "Bundesvoranschlag",
+      "bfg": "BFG, beschlossen"
+    },
+    "figuresNote": "2024 ist der vorläufige Erfolg (tatsächliche Auszahlungen), 2025 und 2026 sind Voranschlagswerte aus dem Doppelbudget. Quelle: Budgetdienst des Parlaments, Budgetanalyse 2025 und 2026, Tabelle 11.",
+    "reshuffleNote": "Hinweis: Mit der BMG-Novelle 2025 wurden Zuständigkeiten zwischen Ressorts verschoben (u. a. Wirtschaft, Klima, Mobilität, Wohnen). Vergleiche mit 2024 sind bei einzelnen Posten daher nur eingeschränkt aussagekräftig."
+  },
+  "trends": {
+    "metaTitle": "Trends: Österreichs Staatsausgaben im Zeitverlauf",
+    "metaDescription": "30 Jahre Staatsausgaben in interaktiven Charts: Österreichs Ausgabenquote im EU-Vergleich, das Wachstum der Ausgaben und die großen Budgetposten 2024–2026 – plus verblüffende Fakten.",
+    "kicker": "Budget im Zeitverlauf",
+    "title": "Trends & Zeitreisen",
+    "lead": "Wie sich Österreichs Ausgaben entwickeln: die großen Budgetposten der letzten Jahre, 30 Jahre Ausgabenquote im EU-Vergleich – und ein paar Zahlen zum Staunen.",
+    "tileTotalLabel": "Bundesbudget {year}",
+    "tileTotalSub": "Auszahlungen laut BFG 2026",
+    "tileQuotaLabel": "Staatsausgaben {year}",
+    "tileQuotaSub": "in % des BIP, Gesamtstaat (Eurostat)",
+    "tileGrowthLabel": "Wachstum des Bundesbudgets",
+    "tileGrowthSub": "von {yearA} auf {yearB}",
+    "tilePerSecondLabel": "Ausgaben pro Sekunde",
+    "tilePerSecondSub": "Bundesbudget 2026, gleichmäßig verteilt",
+    "categoriesTitle": "Die großen Posten: 2024 bis 2026",
+    "categoriesSub": "Auszahlungen des Bundes je Kategorie in Mrd. Euro. Fahre über die Linien für alle Werte – Pensionen und Zinsen wachsen am stärksten, Klima & Umwelt (im Posten „Alles andere“) schrumpft.",
+    "categoriesChartAria": "Liniendiagramm der Auszahlungen je Budgetkategorie, 2024 bis 2026, in Milliarden Euro",
+    "quotaTitle": "30 Jahre Ausgabenquote: Österreich vs. EU",
+    "quotaSub": "Staatsausgaben in Prozent des BIP – Gesamtstaat inklusive Länder, Gemeinden und Sozialversicherung. Die Krisenjahre 2009 und 2020 stechen deutlich heraus.",
+    "quotaSeriesAt": "Österreich",
+    "quotaSeriesEu": "EU-27",
+    "quotaChartAria": "Liniendiagramm der Staatsausgaben in Prozent des BIP seit 1995, Österreich und EU-27 im Vergleich",
+    "milestone2009": "Finanzkrise",
+    "milestone2020": "Covid-19",
+    "spendingTitle": "Von 103 auf 283 Milliarden",
+    "spendingSub": "Österreichs Staatsausgaben in Mrd. Euro seit 1995 (nominell, Gesamtstaat). Ein Teil des Anstiegs ist Inflation – deshalb zeigt das Chart darüber die Quote in % des BIP.",
+    "spendingSeries": "Staatsausgaben (Mrd. €)",
+    "spendingChartAria": "Flächendiagramm der Staatsausgaben Österreichs in Milliarden Euro seit 1995",
+    "factsTitle": "Zahlen zum Staunen",
+    "factsSub": "Alles echte Größen aus dem Bundesbudget 2026 – nur einmal anders ausgerechnet.",
+    "sourceNote": "Quellen: Bundesbudget je Kategorie laut Budgetdienst des Parlaments (Budgetanalyse 2025 und 2026, Tabelle 11); Staatsausgaben und BIP-Quoten: {eurostat}, Gesamtstaat (Sektor Staat, ESVG 2010). Nominelle Werte, nicht inflationsbereinigt."
+  },
+  "countries": {
+    "metaTitle": "Ländervergleich: Staatsausgaben in Europa",
+    "metaDescription": "Wie viel geben Österreich, Deutschland, Frankreich oder Schweden aus – und wofür? Interaktiver Vergleich der Staatsausgaben nach Aufgabenbereichen, in % des BIP und pro Kopf.",
+    "kicker": "Österreich im Ländervergleich",
+    "title": "Wer gibt wie viel wofür aus?",
+    "lead": "Vergleiche die Staatsausgaben europäischer Länder nach Aufgabenbereichen – als Anteil der Wirtschaftsleistung oder pro Kopf, und im direkten Duell mit Österreich.",
+    "scopeNote": "Hier zählt der Gesamtstaat: Bund, Länder, Gemeinden und Sozialversicherung zusammen (Eurostat, {year}). Deshalb sind die Summen größer als das Bundesbudget aus dem Rechner – und international fair vergleichbar.",
+    "total": "Gesamtausgaben",
+    "functionFilterAria": "Aufgabenbereich wählen",
+    "unitPctGdp": "% des BIP",
+    "unitPerCapita": "€ pro Kopf",
+    "rankingTitle": "{function} im Ländervergleich",
+    "rankingSubPct": "Staatsausgaben in Prozent der Wirtschaftsleistung (BIP), 2024. Österreich ist hervorgehoben, die EU-27 dient als Referenz.",
+    "rankingSubPerCapita": "Staatsausgaben in Euro pro Einwohner:in und Jahr, 2024. Österreich ist hervorgehoben, die EU-27 dient als Referenz.",
+    "duelTitle": "Österreich im Duell",
+    "duelSub": "Alle zehn Aufgabenbereiche auf einen Blick: Wo liegt Österreich vorn, wo das Vergleichsland? Fahre über eine Zeile für die genauen Werte.",
+    "duelPickerLabel": "Vergleichen mit",
+    "duelUnitNote": "Ausgaben je Aufgabenbereich in % des BIP, 2024.",
+    "duelAria": "Punktdiagramm: Österreich und {partner} je Aufgabenbereich in Prozent des BIP",
+    "factsTitle": "Fun Facts aus Europa",
+    "factsSub": "Drei Dinge, die im Ländervergleich sofort auffallen.",
+    "sourceNote": "Quelle: Eurostat, Ausgaben des Staates nach Aufgabenbereichen (COFOG, Datensatz gov_10a_exp) und Bevölkerung (tps00001), Berichtsjahr {year}. Gesamtstaat (Sektor Staat, ESVG 2010); Pro-Kopf-Werte aus Gesamtausgaben und Bevölkerung abgeleitet. Werte auf 0,1 Prozentpunkte gerundet.",
+    "names": {
+      "at": "Österreich",
+      "de": "Deutschland",
+      "fr": "Frankreich",
+      "it": "Italien",
+      "es": "Spanien",
+      "pl": "Polen",
+      "nl": "Niederlande",
+      "se": "Schweden",
+      "dk": "Dänemark",
+      "cz": "Tschechien",
+      "ch": "Schweiz",
+      "ie": "Irland",
+      "eu27": "EU-27"
+    }
+  },
+  "cofog": {
+    "gf01": "Allgemeine Verwaltung (inkl. Zinsen)",
+    "gf02": "Verteidigung",
+    "gf03": "Öffentliche Ordnung & Sicherheit",
+    "gf04": "Wirtschaftliche Angelegenheiten",
+    "gf05": "Umweltschutz",
+    "gf06": "Wohnungswesen & Kommunales",
+    "gf07": "Gesundheit",
+    "gf08": "Freizeit, Kultur & Religion",
+    "gf09": "Bildung",
+    "gf10": "Soziale Sicherung"
+  },
+  "facts": {
+    "items": {
+      "perSecond": {
+        "label": "gibt der Bund aus – jede Sekunde",
+        "note": "Rund um die Uhr, 365 Tage im Jahr. Während du diesen Satz gelesen hast, waren es schon wieder rund 12.000 Euro."
+      },
+      "perHeadDay": {
+        "label": "pro Kopf und Tag",
+        "note": "So viel gibt der Bund 2026 rechnerisch für jede Person in Österreich aus – vom Baby bis zur Pensionistin, jeden einzelnen Tag."
+      },
+      "stack": {
+        "label": "hoch wäre der Stapel aus 100-€-Scheinen",
+        "note": "Das gesamte Budget in Hundertern übereinandergelegt – etwa {extra} Mount Everest. Flugzeuge fliegen deutlich niedriger."
+      },
+      "weight": {
+        "label": "wiegen 125,9 Mrd. € in 100-€-Scheinen",
+        "note": "Über 1,2 Milliarden Banknoten. Zum Transport bräuchtest du rund 50 Sattelschlepper."
+      },
+      "interestPerDay": {
+        "label": "kosten die Zinsen – pro Tag",
+        "note": "Die Zinsen auf die Bundesschulden summieren sich 2026 auf 8,9 Mrd. Euro. Das ist mehr, als der Bund für Gesundheit budgetiert."
+      },
+      "earnIt": {
+        "label": "Jahre müsstest du dafür arbeiten",
+        "note": "Bei einem typischen Gehalt von 2.600 € brutto × 14. Die ersten Menschen sind vor etwa 300.000 Jahren entstanden – du bräuchtest gut zehnmal so lang."
+      },
+      "atPerCapita": {
+        "label": "gibt Österreichs Staat pro Kopf und Jahr aus",
+        "note": "Gesamtstaat 2024, alle Ebenen zusammen. Der EU-Durchschnitt liegt bei {extra} – Österreich spielt in der obersten Liga."
+      },
+      "franceSocial": {
+        "label": "des BIP steckt Frankreich in soziale Sicherung",
+        "note": "EU-Spitzenwert. Österreich liegt mit {extra} ebenfalls weit oben – soziale Sicherung ist fast überall der größte Posten."
+      },
+      "irelandQuota": {
+        "label": "beträgt Irlands Ausgabenquote – EU-Minimum",
+        "note": "Weniger als halb so viel wie der EU-Schnitt von {extra}. Der Grund: Irlands BIP ist durch internationale Konzerne stark aufgebläht."
+      }
+    }
   }
 }

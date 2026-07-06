@@ -111,6 +111,7 @@ describe("mapBudgetToSalary", () => {
 describe("computeBudgetView", () => {
   const dataset = {
     budgetYear: 2026,
+    figuresKind: "bfg" as const,
     officialTotalMio: 1000,
     source: {
       publisher: "",

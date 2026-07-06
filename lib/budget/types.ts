@@ -38,8 +38,16 @@ export interface BudgetSource {
   retrievedOn: string;
 }
 
+/**
+ * What kind of figures a year carries: preliminary outturn ("erfolg"),
+ * voted estimate ("bva"), or the enacted federal finance act ("bfg").
+ * Rendered as a badge next to the year, key: years.figures.{kind}.
+ */
+export type FiguresKind = "erfolg" | "bva" | "bfg";
+
 export interface BudgetDataset {
   budgetYear: number;
+  figuresKind: FiguresKind;
   /** Total Auszahlungen as published (million EUR). */
   officialTotalMio: number;
   categories: BudgetCategory[];
@@ -56,6 +64,7 @@ export interface CategoryTotals extends BudgetCategory {
 /** The dataset prepared for rendering: derived totals, shares, display order. */
 export interface BudgetView {
   budgetYear: number;
+  figuresKind: FiguresKind;
   /** Sum over all UGs (million EUR); differs from officialTotalMio only by source rounding. */
   totalMio: number;
   officialTotalMio: number;

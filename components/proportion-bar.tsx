@@ -17,6 +17,10 @@ interface ProportionBarProps {
   size?: "sm" | "lg";
   /** Direct-label wide segments with their share. Legend/table carry the rest. */
   labeled?: boolean;
+  /** Tooltip amount formatting; defaults to salary euros. */
+  formatAmount?: (amount: number) => string;
+  /** Segment aria label; defaults to the salary phrasing (a11y.segmentLabel). */
+  segmentAria?: (args: { name: string; amount: string; share: string }) => string;
   className?: string;
 }
 
@@ -25,6 +29,8 @@ export function ProportionBar({
   emphasisId,
   size = "lg",
   labeled = false,
+  formatAmount,
+  segmentAria,
   className,
 }: ProportionBarProps) {
   const locale = useLocale();
@@ -41,7 +47,9 @@ export function ProportionBar({
       {allocations.map(({ category, amount, share }) => {
         const emphasized = !emphasisId || category.id === emphasisId;
         const name = t(`categories.${category.id}.name`);
-        const amountLabel = formatCurrency(amount, locale);
+        const amountLabel = formatAmount
+          ? formatAmount(amount)
+          : formatCurrency(amount, locale);
         const shareLabel = formatShare(share, locale);
 
         return (
@@ -57,11 +65,15 @@ export function ProportionBar({
             <button
               type="button"
               className="absolute inset-x-0 -inset-y-2 w-full cursor-default rounded-[4px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
-              aria-label={t("a11y.segmentLabel", {
-                name,
-                amount: amountLabel,
-                share: shareLabel,
-              })}
+              aria-label={
+                segmentAria
+                  ? segmentAria({ name, amount: amountLabel, share: shareLabel })
+                  : t("a11y.segmentLabel", {
+                      name,
+                      amount: amountLabel,
+                      share: shareLabel,
+                    })
+              }
             />
             {labeled && share >= 0.08 && (
               <span

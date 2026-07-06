@@ -132,6 +132,7 @@
     "ug-43": "Environment, climate and circular economy",
     "ug-44": "Fiscal equalisation",
     "ug-45": "Federal assets",
+    "ug-46": "Financial market stability",
     "ug-58": "Financing, currency swap agreements"
   },
   "summary": {
@@ -170,6 +171,180 @@
   "a11y": {
     "segmentLabel": "{name}: {amount} – {share} of your salary",
     "emphasisBarLabel": "{name} relative to the rest of your salary",
-    "heroFigure": "Total federal expenditure 2026"
+    "heroFigure": "Total federal expenditure 2026",
+    "budgetSegmentLabel": "{name}: {amount} – {share} of the {year} budget"
+  },
+  "nav": {
+    "label": "More views",
+    "years": "Years",
+    "trends": "Trends",
+    "countries": "Countries"
+  },
+  "explore": {
+    "title": "Explore more",
+    "sub": "The budget over time, year by year, and next to other countries – interactive and built on real figures.",
+    "years": {
+      "title": "Year comparison",
+      "text": "2024, 2025 and 2026 side by side: which items grow, which shrink?",
+      "cta": "Compare years"
+    },
+    "trends": {
+      "title": "Trends",
+      "text": "30 years of government spending in curves – plus the big budget items over time.",
+      "cta": "See the trends"
+    },
+    "countries": {
+      "title": "Country comparison",
+      "text": "How much do Austria, Germany or Sweden spend – and on what?",
+      "cta": "Compare countries"
+    }
+  },
+  "charts": {
+    "showTable": "Show data as a table",
+    "hideTable": "Hide table"
+  },
+  "years": {
+    "metaTitle": "Year comparison: Austria's budget 2024–2026",
+    "metaDescription": "Compare Austria's federal budget across years: expenditure for 2024, 2025 and 2026 side by side, with changes per category – interactive and built on real figures.",
+    "kicker": "The budget, year by year",
+    "title": "What changes from year to year",
+    "lead": "Pick two years and see how federal expenditure shifts – item by item, using the same categories as the calculator.",
+    "pickerA": "Year A",
+    "pickerB": "Year B",
+    "sameYear": "You are comparing {year} with itself – pick two different years above.",
+    "headline": "From <strong>{totalA}</strong> ({yearA}) to <strong>{totalB}</strong> ({yearB}): a change of <strong>{delta}</strong>, or {pct}.",
+    "bnUnit": "bn €",
+    "deltaTitle": "Change per category: {yearB} vs {yearA}",
+    "deltaSub": "A bar to the right means more money, to the left means less. The values sit at the tip of each bar.",
+    "tableCaption": "Expenditure per category in both years, with absolute and relative change",
+    "figures": {
+      "erfolg": "preliminary outturn",
+      "bva": "voted estimate",
+      "bfg": "enacted budget"
+    },
+    "figuresNote": "2024 is the preliminary outturn (actual payments); 2025 and 2026 are estimates from the double budget. Source: Parliamentary Budget Office, budget analysis 2025 and 2026, table 11.",
+    "reshuffleNote": "Note: the 2025 ministries reform moved responsibilities between departments (economy, climate, mobility, housing, among others). Comparisons with 2024 are therefore only partly meaningful for some items."
+  },
+  "trends": {
+    "metaTitle": "Trends: Austria's government spending over time",
+    "metaDescription": "30 years of government spending in interactive charts: Austria's spending ratio vs the EU, the growth of expenditure, and the big budget items 2024–2026 – plus astonishing facts.",
+    "kicker": "The budget over time",
+    "title": "Trends & time travel",
+    "lead": "How Austria's spending evolves: the big budget items of recent years, 30 years of spending ratios in EU comparison – and a few numbers to marvel at.",
+    "tileTotalLabel": "Federal budget {year}",
+    "tileTotalSub": "expenditure under the 2026 Federal Finance Act",
+    "tileQuotaLabel": "Government spending {year}",
+    "tileQuotaSub": "% of GDP, general government (Eurostat)",
+    "tileGrowthLabel": "Federal budget growth",
+    "tileGrowthSub": "from {yearA} to {yearB}",
+    "tilePerSecondLabel": "Spending per second",
+    "tilePerSecondSub": "2026 federal budget, spread evenly",
+    "categoriesTitle": "The big items: 2024 to 2026",
+    "categoriesSub": "Federal expenditure per category in billion euros. Hover the lines for all values – pensions and interest grow fastest, while climate & environment (inside “Everything else”) shrinks.",
+    "categoriesChartAria": "Line chart of expenditure per budget category, 2024 to 2026, in billion euros",
+    "quotaTitle": "30 years of spending ratios: Austria vs the EU",
+    "quotaSub": "Government spending as a percentage of GDP – general government including states, municipalities and social security. The crisis years 2009 and 2020 stand out clearly.",
+    "quotaSeriesAt": "Austria",
+    "quotaSeriesEu": "EU-27",
+    "quotaChartAria": "Line chart of government spending as a percentage of GDP since 1995, Austria compared with the EU-27",
+    "milestone2009": "Financial crisis",
+    "milestone2020": "Covid-19",
+    "spendingTitle": "From 103 to 283 billion",
+    "spendingSub": "Austria's government spending in billion euros since 1995 (nominal, general government). Part of the rise is inflation – which is why the chart above shows the ratio in % of GDP.",
+    "spendingSeries": "Government spending (bn €)",
+    "spendingChartAria": "Area chart of Austria's government spending in billion euros since 1995",
+    "factsTitle": "Numbers to marvel at",
+    "factsSub": "All real quantities from the 2026 federal budget – just calculated a little differently.",
+    "sourceNote": "Sources: federal budget per category from the Parliamentary Budget Office (budget analysis 2025 and 2026, table 11); government spending and GDP ratios: {eurostat}, general government (ESA 2010). Nominal values, not adjusted for inflation."
+  },
+  "countries": {
+    "metaTitle": "Country comparison: government spending in Europe",
+    "metaDescription": "How much do Austria, Germany, France or Sweden spend – and on what? Interactive comparison of government spending by function, as % of GDP and per capita.",
+    "kicker": "Austria compared with other countries",
+    "title": "Who spends how much on what?",
+    "lead": "Compare government spending across European countries by function – as a share of economic output or per capita, and in a head-to-head duel with Austria.",
+    "scopeNote": "This page counts general government: federal, state and local levels plus social security combined (Eurostat, {year}). That is why the totals are larger than the federal budget in the calculator – and fairly comparable across countries.",
+    "total": "Total expenditure",
+    "functionFilterAria": "Choose a function",
+    "unitPctGdp": "% of GDP",
+    "unitPerCapita": "€ per capita",
+    "rankingTitle": "{function} across countries",
+    "rankingSubPct": "Government spending as a percentage of economic output (GDP), 2024. Austria is highlighted; the EU-27 serves as a reference.",
+    "rankingSubPerCapita": "Government spending in euros per inhabitant per year, 2024. Austria is highlighted; the EU-27 serves as a reference.",
+    "duelTitle": "Austria head to head",
+    "duelSub": "All ten functions at a glance: where is Austria ahead, where is the other country? Hover a row for exact values.",
+    "duelPickerLabel": "Compare with",
+    "duelUnitNote": "Spending per function in % of GDP, 2024.",
+    "duelAria": "Dot plot: Austria and {partner} per function as a percentage of GDP",
+    "factsTitle": "Fun facts from Europe",
+    "factsSub": "Three things that stand out immediately in the country comparison.",
+    "sourceNote": "Source: Eurostat, general government expenditure by function (COFOG, dataset gov_10a_exp) and population (tps00001), reference year {year}. General government (ESA 2010); per-capita values derived from total expenditure and population. Values rounded to 0.1 percentage points.",
+    "names": {
+      "at": "Austria",
+      "de": "Germany",
+      "fr": "France",
+      "it": "Italy",
+      "es": "Spain",
+      "pl": "Poland",
+      "nl": "Netherlands",
+      "se": "Sweden",
+      "dk": "Denmark",
+      "cz": "Czechia",
+      "ch": "Switzerland",
+      "ie": "Ireland",
+      "eu27": "EU-27"
+    }
+  },
+  "cofog": {
+    "gf01": "General public services (incl. interest)",
+    "gf02": "Defence",
+    "gf03": "Public order & safety",
+    "gf04": "Economic affairs",
+    "gf05": "Environmental protection",
+    "gf06": "Housing & community amenities",
+    "gf07": "Health",
+    "gf08": "Recreation, culture & religion",
+    "gf09": "Education",
+    "gf10": "Social protection"
+  },
+  "facts": {
+    "items": {
+      "perSecond": {
+        "label": "is what the federal government spends – every second",
+        "note": "Around the clock, 365 days a year. While you read this sentence, another 12,000 euros or so went out."
+      },
+      "perHeadDay": {
+        "label": "per person per day",
+        "note": "That is how much the federal budget 2026 spends, arithmetically, on every person in Austria – from babies to pensioners, every single day."
+      },
+      "stack": {
+        "label": "high – the budget stacked in €100 notes",
+        "note": "The whole budget piled up in hundreds – about {extra} Mount Everests. Airliners cruise far below that."
+      },
+      "weight": {
+        "label": "is the weight of €125.9bn in €100 notes",
+        "note": "More than 1.2 billion banknotes. You would need around 50 semi-trailer trucks to move them."
+      },
+      "interestPerDay": {
+        "label": "is what interest costs – per day",
+        "note": "Interest on federal debt adds up to €8.9bn in 2026. That is more than the federal budget allocates to health."
+      },
+      "earnIt": {
+        "label": "years of work to earn the budget",
+        "note": "On a typical salary of €2,600 gross × 14. Modern humans emerged roughly 300,000 years ago – you would need over ten times as long."
+      },
+      "atPerCapita": {
+        "label": "is what Austria's state spends per person per year",
+        "note": "General government 2024, all levels combined. The EU average is {extra} – Austria plays in the top league."
+      },
+      "franceSocial": {
+        "label": "of GDP goes into social protection in France",
+        "note": "The EU's top value. Austria, at {extra}, also ranks near the top – social protection is the biggest item almost everywhere."
+      },
+      "irelandQuota": {
+        "label": "is Ireland's spending ratio – the EU minimum",
+        "note": "Less than half the EU average of {extra}. The reason: Ireland's GDP is heavily inflated by multinational corporations."
+      }
+    }
   }
 }

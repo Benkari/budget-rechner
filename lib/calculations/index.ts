@@ -103,6 +103,7 @@ export function computeBudgetView(dataset: BudgetDataset): BudgetView {
 
   return {
     budgetYear: dataset.budgetYear,
+    figuresKind: dataset.figuresKind,
     totalMio,
     officialTotalMio: dataset.officialTotalMio,
     categories,
