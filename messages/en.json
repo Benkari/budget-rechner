@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "title": "If Austria's budget were your salary",
+    "description": "Enter your salary and see how much of it would go to pensions, education, health & co. – split exactly like Austria's 2026 federal budget. An interactive, purely illustrative comparison.",
+    "siteName": "Budget × Salary"
+  },
+  "units": {
+    "billions": "€{value}bn",
+    "millions": "€{value}m"
+  },
+  "header": {
+    "wordmark": "Budget × Salary",
+    "skipToContent": "Skip to content",
+    "languageLabel": "Choose language"
+  },
+  "hero": {
+    "kicker": "Austria's 2026 federal budget, explained interactively",
+    "titleLine1": "If Austria's budget",
+    "titleLine2": "were your salary",
+    "lead": "Austria spends {total} a year. A number nobody can picture. So let's scale it down to a number you know very well: your salary.",
+    "totalLabel": "Expenditure under the 2026 Federal Finance Act",
+    "cta": "Try it",
+    "sourceNote": "Built on real figures from the 2026 Federal Finance Act",
+    "scrollHint": "Scroll to start"
+  },
+  "concept": {
+    "title": "How it works",
+    "step1Title": "Your salary",
+    "step1Text": "You tell us what you earn. The number stays in your browser and is never sent anywhere.",
+    "step2Title": "Same proportions",
+    "step2Text": "We split your salary exactly the way Austria splits its budget – percent by percent.",
+    "step3Title": "Your mini state budget",
+    "step3Text": "You see how much of your money would go to pensions, education or health if it were the national budget.",
+    "disclaimer": "Important: this is an illustrative comparison of proportions. It does not show where your taxes actually go."
+  },
+  "input": {
+    "title": "What do you earn?",
+    "hint": "Gross or net – the proportions don't care.",
+    "monthly": "Per month",
+    "yearly": "Per year",
+    "amountLabel": "Your salary in euros",
+    "inputAria": "Enter salary in euros",
+    "sliderAria": "Choose salary with the slider",
+    "periodAria": "Choose period",
+    "presetsLabel": "Quick picks",
+    "conversionNote": "Converted using 14 salary payments (incl. holiday and Christmas pay, as is standard in Austria)",
+    "privacy": "Your input never leaves your device."
+  },
+  "transform": {
+    "kicker": "The scale",
+    "budgetLabel": "Austria's 2026 expenditure",
+    "salaryLabel": "Your salary {period, select, monthly {per month} yearly {per year} other {}}",
+    "factorLine": "The federal budget is about {factor} times your annual salary.",
+    "yearlyBasis": "Annual salary: {salary} × 14 payments = {yearly}",
+    "sameSplit": "But the split works the same at any scale.",
+    "sameSplitSub": "Same percentages – your scale. Keep scrolling through the items:"
+  },
+  "sections": {
+    "kicker": "{share} of your salary",
+    "fromYourSalary": "of {salary} {period, select, monthly {per month} yearly {per year} other {}}",
+    "budgetContext": "In the real 2026 budget: {amount}",
+    "includes": "What's inside:",
+    "restMore": "and more – all listed in the table below."
+  },
+  "categories": {
+    "pensionen": {
+      "name": "Pensions",
+      "blurb": "The budget's biggest item: the federal contribution to the pension system and pensions for civil servants. More than one euro in four goes here."
+    },
+    "bildung-forschung": {
+      "name": "Education & research",
+      "blurb": "Schools and teachers, universities and universities of applied sciences, plus research funding – from primary school to basic research."
+    },
+    "arbeit-soziales": {
+      "name": "Labour & social affairs",
+      "blurb": "Unemployment benefits and labour-market programmes, plus social benefits such as long-term care allowance and consumer protection."
+    },
+    "sicherheit-verteidigung": {
+      "name": "Security & defence",
+      "blurb": "The armed forces, investing heavily under the 2032+ build-up plan, plus the police, domestic security, asylum and migration."
+    },
+    "familie-jugend": {
+      "name": "Family & youth",
+      "blurb": "Family allowance, childcare benefit and other family services – largely funded through the family burden equalisation fund."
+    },
+    "zinsen": {
+      "name": "Interest & financing",
+      "blurb": "Interest on the federal government's debt. Higher interest rates have made this item grow noticeably in recent years."
+    },
+    "mobilitaet": {
+      "name": "Mobility",
+      "blurb": "Expanding rail infrastructure, subsidies for the federal railways (ÖBB), publicly ordered train services and the Klimaticket."
+    },
+    "gesundheit": {
+      "name": "Health",
+      "blurb": "The federal share of health care: contributions to hospital financing, prevention and public health."
+    },
+    "rest": {
+      "name": "Everything else",
+      "blurb": "Fiscal equalisation, agriculture and regions, justice, climate and environment, arts and culture, foreign affairs and the state's administration."
+    }
+  },
+  "ugs": {
+    "ug-01": "Presidential Chancellery",
+    "ug-02": "Federal legislation",
+    "ug-03": "Constitutional Court",
+    "ug-04": "Supreme Administrative Court",
+    "ug-05": "Ombudsman Board",
+    "ug-06": "Court of Audit",
+    "ug-10": "Federal Chancellery",
+    "ug-11": "Interior",
+    "ug-12": "Foreign affairs",
+    "ug-13": "Justice",
+    "ug-14": "Military affairs",
+    "ug-15": "Financial administration",
+    "ug-17": "Housing, media, telecommunications and sport",
+    "ug-18": "Asylum and migration",
+    "ug-20": "Labour",
+    "ug-21": "Social affairs and consumer protection",
+    "ug-22": "Pension insurance",
+    "ug-23": "Pensions – civil servants",
+    "ug-24": "Health",
+    "ug-25": "Family and youth",
+    "ug-30": "Education",
+    "ug-31": "Science and research",
+    "ug-32": "Arts and culture",
+    "ug-33": "Economy (research)",
+    "ug-34": "Innovation and technology (research)",
+    "ug-40": "Economy",
+    "ug-41": "Mobility",
+    "ug-42": "Agriculture, forestry, regions and water management",
+    "ug-43": "Environment, climate and circular economy",
+    "ug-44": "Fiscal equalisation",
+    "ug-45": "Federal assets",
+    "ug-58": "Financing, currency swap agreements"
+  },
+  "summary": {
+    "title": "Your salary as a state budget",
+    "subtitle": "The full split of {salary} {period, select, monthly {per month} yearly {per year} other {}} – percent by percent, as in the 2026 Federal Finance Act.",
+    "barAria": "Breakdown of your salary by budget category",
+    "totalRow": "Total",
+    "tableCaption": "Full breakdown by category and budget chapter",
+    "tableToggleShow": "Show all budget chapters",
+    "tableToggleHide": "Hide budget chapters",
+    "colCategory": "Category",
+    "colShare": "Share",
+    "colYours": "Your amount",
+    "colBudget": "2026 budget",
+    "share": "Share",
+    "copy": "Copy as text",
+    "copied": "Copied!",
+    "shareIntro": "If my salary were split like Austria's 2026 federal budget:",
+    "shareOutro": "Try it yourself: {url}",
+    "disclaimerTitle": "Illustrative comparison – not a tax calculation",
+    "disclaimerBody": "This split only transfers the proportions of the 2026 federal budget onto your salary. It does not show where your taxes or contributions actually go – the federal budget is financed from many sources, and your personal tax burden is distributed differently.",
+    "compareNote": "For comparison, the original: Austria's 2026 federal budget totals {total} in expenditure."
+  },
+  "footer": {
+    "dataTitle": "Data source",
+    "dataText": "Expenditure by budget chapter under the 2026 Federal Finance Act (double budget 2025/2026), based on the budget analysis by the Parliamentary Budget Office.",
+    "lawLinkLabel": "2026 Federal Finance Act (Parliament)",
+    "docLinkLabel": "Budget Office: budget analysis 2025 and 2026",
+    "bmfLinkLabel": "Ministry of Finance: budget 2025/2026",
+    "retrieved": "Data status: Federal Finance Act 2026 · retrieved {date}",
+    "disclaimer": "An independent educational project, not an official service of the Republic of Austria. A purely illustrative comparison of proportions – not a tax or contribution calculation.",
+    "credit": "A project by Benjamin Karimaei",
+    "githubLabel": "GitHub",
+    "languageTitle": "Language"
+  },
+  "a11y": {
+    "segmentLabel": "{name}: {amount} – {share} of your salary",
+    "emphasisBarLabel": "{name} relative to the rest of your salary",
+    "heroFigure": "Total federal expenditure 2026"
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "title": "Wenn Österreichs Budget dein Gehalt wäre",
+    "description": "Gib dein Gehalt ein und sieh, wie viel davon in Pensionen, Bildung, Gesundheit & Co. fließen würde – aufgeteilt exakt wie Österreichs Bundesbudget 2026. Ein interaktiver, rein illustrativer Größenvergleich.",
+    "siteName": "Budget × Gehalt"
+  },
+  "units": {
+    "billions": "{value} Mrd. €",
+    "millions": "{value} Mio. €"
+  },
+  "header": {
+    "wordmark": "Budget × Gehalt",
+    "skipToContent": "Zum Inhalt springen",
+    "languageLabel": "Sprache wählen"
+  },
+  "hero": {
+    "kicker": "Bundesbudget 2026, interaktiv erklärt",
+    "titleLine1": "Wenn Österreichs Budget",
+    "titleLine2": "dein Gehalt wäre",
+    "lead": "Österreich gibt {total} pro Jahr aus. Eine Zahl, die niemand greifen kann. Also rechnen wir sie auf eine Summe herunter, die du sehr gut kennst: dein Gehalt.",
+    "totalLabel": "Auszahlungen laut Bundesfinanzgesetz 2026",
+    "cta": "Ausprobieren",
+    "sourceNote": "Mit echten Zahlen aus dem Bundesfinanzgesetz 2026",
+    "scrollHint": "Scrollen, um zu starten"
+  },
+  "concept": {
+    "title": "So funktioniert es",
+    "step1Title": "Dein Gehalt",
+    "step1Text": "Du gibst an, was du verdienst. Die Zahl bleibt in deinem Browser und wird nirgendwohin übertragen.",
+    "step2Title": "Gleiche Proportionen",
+    "step2Text": "Wir teilen dein Gehalt exakt so auf, wie Österreich sein Budget aufteilt – Prozent für Prozent.",
+    "step3Title": "Dein Mini-Staatsbudget",
+    "step3Text": "Du siehst, wie viel von deinem Geld in Pensionen, Bildung oder Gesundheit ginge, wäre es das Staatsbudget.",
+    "disclaimer": "Wichtig: Das ist ein anschaulicher Größenvergleich. Er zeigt nicht, wohin deine Steuern oder Abgaben tatsächlich fließen."
+  },
+  "input": {
+    "title": "Was verdienst du?",
+    "hint": "Brutto oder netto – für die Proportionen ist das egal.",
+    "monthly": "Pro Monat",
+    "yearly": "Pro Jahr",
+    "amountLabel": "Dein Gehalt in Euro",
+    "inputAria": "Gehalt in Euro eingeben",
+    "sliderAria": "Gehalt mit dem Schieberegler wählen",
+    "periodAria": "Zeitraum wählen",
+    "presetsLabel": "Schnellauswahl",
+    "conversionNote": "Umrechnung mit 14 Bezügen (inkl. Urlaubs- und Weihnachtsgeld)",
+    "privacy": "Deine Eingabe bleibt auf deinem Gerät."
+  },
+  "transform": {
+    "kicker": "Der Maßstab",
+    "budgetLabel": "Österreichs Auszahlungen 2026",
+    "salaryLabel": "Dein Gehalt {period, select, monthly {pro Monat} yearly {pro Jahr} other {}}",
+    "factorLine": "Das Bundesbudget ist rund {factor}-mal so groß wie dein Jahresgehalt.",
+    "yearlyBasis": "Jahresgehalt: {salary} × 14 Bezüge = {yearly}",
+    "sameSplit": "Aber die Aufteilung funktioniert bei jeder Summe gleich.",
+    "sameSplitSub": "Gleiche Prozente – nur dein Maßstab. Scroll weiter durch die Posten:"
+  },
+  "sections": {
+    "kicker": "{share} deines Gehalts",
+    "fromYourSalary": "von {salary} {period, select, monthly {im Monat} yearly {im Jahr} other {}}",
+    "budgetContext": "Im echten Budget 2026: {amount}",
+    "includes": "Dahinter stecken:",
+    "restMore": "und weitere Posten – alle in der Tabelle unten."
+  },
+  "categories": {
+    "pensionen": {
+      "name": "Pensionen",
+      "blurb": "Der größte Posten des Budgets: der Bundeszuschuss zur Pensionsversicherung und die Pensionen der Beamtinnen und Beamten. Mehr als jeder vierte Euro fließt hierhin."
+    },
+    "bildung-forschung": {
+      "name": "Bildung & Forschung",
+      "blurb": "Schulen und Pädagog:innen, Universitäten und Fachhochschulen sowie die Forschungsförderung – von der Volksschule bis zur Grundlagenforschung."
+    },
+    "arbeit-soziales": {
+      "name": "Arbeit & Soziales",
+      "blurb": "Arbeitslosengeld und Arbeitsmarktförderung, dazu Sozialleistungen wie das Pflegegeld und der Konsumentenschutz."
+    },
+    "sicherheit-verteidigung": {
+      "name": "Sicherheit & Verteidigung",
+      "blurb": "Das Bundesheer, das mit dem Aufbauplan 2032+ kräftig investiert, dazu Polizei und Innere Sicherheit sowie Asyl- und Fremdenwesen."
+    },
+    "familie-jugend": {
+      "name": "Familie & Jugend",
+      "blurb": "Familienbeihilfe, Kinderbetreuungsgeld und weitere Familienleistungen – großteils finanziert über den Familienlastenausgleichsfonds."
+    },
+    "zinsen": {
+      "name": "Zinsen & Finanzierung",
+      "blurb": "Die Zinsen auf die Schulden des Bundes. Durch das höhere Zinsniveau ist dieser Posten zuletzt deutlich gewachsen."
+    },
+    "mobilitaet": {
+      "name": "Mobilität",
+      "blurb": "Der Ausbau der Bahn-Infrastruktur, Zuschüsse an die ÖBB, bestellte Zugverbindungen und das Klimaticket."
+    },
+    "gesundheit": {
+      "name": "Gesundheit",
+      "blurb": "Der Bundesanteil an der Gesundheitsversorgung: Beiträge zur Krankenanstaltenfinanzierung, Vorsorge und öffentliche Gesundheit."
+    },
+    "rest": {
+      "name": "Alles andere",
+      "blurb": "Finanzausgleich, Landwirtschaft und Regionen, Justiz, Klima und Umwelt, Kunst und Kultur, Außenpolitik und die Verwaltung des Staates."
+    }
+  },
+  "ugs": {
+    "ug-01": "Präsidentschaftskanzlei",
+    "ug-02": "Bundesgesetzgebung",
+    "ug-03": "Verfassungsgerichtshof",
+    "ug-04": "Verwaltungsgerichtshof",
+    "ug-05": "Volksanwaltschaft",
+    "ug-06": "Rechnungshof",
+    "ug-10": "Bundeskanzleramt",
+    "ug-11": "Inneres",
+    "ug-12": "Äußeres",
+    "ug-13": "Justiz",
+    "ug-14": "Militärische Angelegenheiten",
+    "ug-15": "Finanzverwaltung",
+    "ug-17": "Wohnen, Medien, Telekommunikation und Sport",
+    "ug-18": "Fremdenwesen",
+    "ug-20": "Arbeit",
+    "ug-21": "Soziales und Konsumentenschutz",
+    "ug-22": "Pensionsversicherung",
+    "ug-23": "Pensionen – Beamtinnen und Beamte",
+    "ug-24": "Gesundheit",
+    "ug-25": "Familie und Jugend",
+    "ug-30": "Bildung",
+    "ug-31": "Wissenschaft und Forschung",
+    "ug-32": "Kunst und Kultur",
+    "ug-33": "Wirtschaft (Forschung)",
+    "ug-34": "Innovation und Technologie (Forschung)",
+    "ug-40": "Wirtschaft",
+    "ug-41": "Mobilität",
+    "ug-42": "Land- und Forstwirtschaft, Regionen und Wasserwirtschaft",
+    "ug-43": "Umwelt, Klima und Kreislaufwirtschaft",
+    "ug-44": "Finanzausgleich",
+    "ug-45": "Bundesvermögen",
+    "ug-58": "Finanzierungen, Währungstauschverträge"
+  },
+  "summary": {
+    "title": "Dein Gehalt als Staatsbudget",
+    "subtitle": "Die komplette Aufteilung von {salary} {period, select, monthly {im Monat} yearly {im Jahr} other {}} – Prozent für Prozent wie im Bundesfinanzgesetz 2026.",
+    "barAria": "Aufteilung deines Gehalts nach Budgetkategorien",
+    "totalRow": "Gesamt",
+    "tableCaption": "Vollständige Aufschlüsselung nach Kategorien und Untergliederungen",
+    "tableToggleShow": "Alle Untergliederungen anzeigen",
+    "tableToggleHide": "Untergliederungen ausblenden",
+    "colCategory": "Kategorie",
+    "colShare": "Anteil",
+    "colYours": "Dein Betrag",
+    "colBudget": "Budget 2026",
+    "share": "Teilen",
+    "copy": "Als Text kopieren",
+    "copied": "Kopiert!",
+    "shareIntro": "Wenn mein Gehalt wie Österreichs Bundesbudget 2026 aufgeteilt wäre:",
+    "shareOutro": "Selbst ausprobieren: {url}",
+    "disclaimerTitle": "Illustrativer Vergleich – keine Steuerrechnung",
+    "disclaimerBody": "Diese Aufteilung überträgt nur die Proportionen des Bundesbudgets 2026 auf dein Gehalt. Sie zeigt nicht, wohin deine Steuern oder Abgaben tatsächlich fließen – das Bundesbudget wird aus vielen Quellen finanziert und deine persönliche Abgabenlast verteilt sich anders.",
+    "compareNote": "Zum Vergleich das Original: Österreichs Bundesbudget 2026 umfasst {total} an Auszahlungen."
+  },
+  "footer": {
+    "dataTitle": "Datenquelle",
+    "dataText": "Auszahlungen nach Untergliederungen laut Bundesfinanzgesetz 2026 (Doppelbudget 2025/2026), aufbereitet nach der Budgetanalyse des Budgetdienstes des Parlaments.",
+    "lawLinkLabel": "Bundesfinanzgesetz 2026 (Parlament)",
+    "docLinkLabel": "Budgetdienst: Budgetanalyse 2025 und 2026",
+    "bmfLinkLabel": "BMF: Budget 2025/2026",
+    "retrieved": "Datenstand: BFG 2026 · abgerufen am {date}",
+    "disclaimer": "Unabhängiges Bildungsprojekt, kein offizielles Angebot der Republik Österreich. Rein illustrativer Proportionsvergleich – keine Steuer- oder Abgabenberechnung.",
+    "credit": "Ein Projekt von Benjamin Karimaei",
+    "githubLabel": "GitHub",
+    "languageTitle": "Sprache"
+  },
+  "a11y": {
+    "segmentLabel": "{name}: {amount} – {share} deines Gehalts",
+    "emphasisBarLabel": "{name} im Verhältnis zu deinem restlichen Gehalt",
+    "heroFigure": "Gesamtauszahlungen des Bundes 2026"
+  }
+}
